@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - EduVibe</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" type="eco icon" href="Images/Icon.jpg">
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Register for EduVibe</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Create Your Account</h2>
+            <form class="register-form" action="#" method="post">
+
+                <label for="name">Name :</label>
+                <input type="text" id="first_name" name="first_name" required>
+
+                <label for="surname">Last Name :</label>
+                <input type="text" id="last_name" name="last_name" required>
+
+                <label for="email">Email Address : </label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="password">Password :</label>
+                <input type="password" id="password" name="password" required>
+
+
+                <label for="confirm-password">Confirm Password :</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+
+                <p id="password-error" class="error-message"></p>
+
+                <label for="course">Preferred Course :</label>
+
+                <select id="course" name="course">
+                    <option value="webdev">Web Development</option>
+                    <option value="python">Python Programming</option>
+                    <option value="SoftwareDev">Java</option>
+                </select>
+
+                <button type="submit" class="cta-button">Register</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 E-Learning Platform. All Rights Reserved.</p>
+    </footer>
+</body>
+
+</html>
